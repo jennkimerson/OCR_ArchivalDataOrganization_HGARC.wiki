@@ -1,7 +1,6 @@
-# Mk. 1 #
 The initial approach we attempted to process archival data
 
-## Project Plan ##
+# Project Plan #
 * Find document
 * Ghost4J: PDF -> Series of images
 * Tesseract OCR: Images[] -> String[] (regarding whitespace)
@@ -10,6 +9,6 @@ The initial approach we attempted to process archival data
 * Prompt user for categories
 * Make and arrange Excel spreadsheet based on cluster[]
 
-## Problems: ##
+# Problems: #
 * Inaccurate text conversion due to white space deletions
   * Indentations mark categories of the source, thus curicial in archival data organization
