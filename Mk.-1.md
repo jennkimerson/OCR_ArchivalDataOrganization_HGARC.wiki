@@ -1,4 +1,4 @@
-The initial approach we attempted to process archival data
+`**The initial approach we attempted to process archival data**`
 
 # Project Plan #
 * Find document
