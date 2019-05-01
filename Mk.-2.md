@@ -8,7 +8,7 @@
 * Improve OCR or create common error patcher
 
 # Project Plan #
-##I. File Conversion ##
+## I. File Conversion ##
 Break large PDF files of Archival Data (Inventories, Descriptions, Listings) to smaller series of images to allow the OCR string to fit
 
 ## II. Clean File ##
