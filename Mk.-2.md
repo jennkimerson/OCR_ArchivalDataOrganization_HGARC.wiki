@@ -1,5 +1,4 @@
-
-## Mk. 2 ##
+**Attempt to improve Mk. 1 to process sample archival data**
 
 ### Primary Revisions from Mk. 1 ###
 * Image editing step deseriable
@@ -31,3 +30,5 @@ Categorize the data
 #### VII. Reassemble Data ####
 Create a CSV or Excel file with the processed data
 
+### Problem ###
+* I
